@@ -1,6 +1,12 @@
 # Návrhy kresby pro kartu 009
 Zatím neschváleno, karty tyto obrázky nepoužívají.
 
+## 3. Kresba tuší
+![Tuš](009-tus.jpg)
+
+Póza, proporce a světlo podle fotky ze serveru Pexels, kterou poslal uživatel jako vzor
+(konkrétní odkaz a licenci jsme neověřili). Fotka v repozitáři není. `python3 tus.py` (vedle `skica.py`).
+
 ## 2. Volná skica
 ![Skica](009-skica.jpg)
 
