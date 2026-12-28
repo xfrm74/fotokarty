@@ -52,7 +52,7 @@ Klidný portrét s měkkým světlem, které kreslí tvar obličeje.
 ## Nejde to?
 - **Stinná tvář je černá.** Přibliž desku nebo člověka natoč víc k oknu.
 - **Pleť přepálená.** Korekce −0,7 EV nebo o krok dál od okna.
-- **ISO naráží na strop.** Zkrať vzdálenost k oknu nebo dej čas 1/160.
+- **ISO naráží na strop.** Přisuň člověka k oknu nebo dej čas 1/160. Prosvítá-li slunce, zkrať na 1/1000.
 
 ## Tip
 Záclona udělá z prudkého slunce velký měkký zdroj.

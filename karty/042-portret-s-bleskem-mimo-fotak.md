@@ -5,7 +5,7 @@ tema: Pes, lidé, doma
 rezim: M
 clona: f/5,6
 cas: 1/160
-iso: 100–400
+iso: 100–400, bez blesku až 3200
 ohnisko: 60–80 mm
 ostreni: AF-C, rozpoznání Člověk (oko)
 svetlo: blesk 45° stranou a shora
@@ -19,7 +19,7 @@ Jedno světlo mimo osu nakreslí tvar tváře a ztmaví pozadí.
 ## Nastavení
 | Volba | Hodnota |
 |---|---|
-| Režim | M, ISO 100–400 |
+| Režim | M, ISO 100–400 (bez blesku auto, max 3200) |
 | Clona | f/5,6 |
 | Čas | 1/160 s |
 | Ohnisko | 60–80 mm |
@@ -31,7 +31,7 @@ Jedno světlo mimo osu nakreslí tvar tváře a ztmaví pozadí.
 ### Bez blesku
 <img src="../kresby/042-svetlo.svg" alt="Plán světla bez blesku: Portrét s bleskem mimo foťák" width="460">
 
-- **Přirozené:** bez blesku stejný tvar udělá okno z boku.
+- **Přirozené:** bez blesku stejný tvar udělá okno z boku; ISO nech na auto do 3200.
 - **Umělé:** stolní lampa 45° stranou, pak ISO nahoru.
 
 ### S bleskem

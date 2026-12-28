@@ -32,12 +32,12 @@ Stan, hrnek a první slunce vypráví, že noc je za vámi.
 <img src="../kresby/043-svetlo.svg" alt="Plán světla bez blesku: Ráno v bivaku" width="460">
 
 - **Přirozené:** prvních 30 minut po východu, slunce z boku kreslí látku stanu.
-- **Umělé:** čelovka uvnitř stanu před východem.
+- **Umělé:** čelovka uvnitř stanu před východem: stativ, f/4,5, 1 s, ISO 800.
 
 ### S bleskem
 <img src="../kresby/043-blesk.svg" alt="Plán světla s bleskem: Ráno v bivaku" width="460">
 
-- **Blesk:** jen lehce do stínu tváře: TTL −2 EV, při čase kratším než 1/160 s HSS.
+- **Blesk:** jen lehce do stínu tváře, do 3 m: 1/160 s bez HSS, TTL −2 EV.
 
 ## Kompozice
 **Hlavní:** stan na jedné třetině, člověk na druhé, krajina za nimi.

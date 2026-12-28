@@ -37,7 +37,7 @@ Radost z běhu zachycená zepředu a z jejich výšky.
 ### S bleskem
 <img src="../kresby/164-blesk.svg" alt="Plán světla s bleskem: Běžící děti" width="460">
 
-- **Blesk:** jen lehké vyjasnění v HSS a po jednom snímku; v sérii ho nestíhá.
+- **Blesk:** vypni. Na běžící děti je potřeba HSS a ta dosvítí sotva na 1,5 m.
 
 ## Kompozice
 **Hlavní:** před dětmi volný prostor, horizont nad hlavami nebo vysoko.

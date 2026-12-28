@@ -31,7 +31,7 @@ Obojek nakreslí za běžícím psem barevnou stopu.
 ### Bez blesku
 <img src="../kresby/039-svetlo.svg" alt="Plán světla bez blesku: Pes se svítícím obojkem" width="460">
 
-- **Přirozené:** modrá hodinka, než úplně ztmavne; obloha dá obrys.
+- **Přirozené:** modrá hodinka, než úplně ztmavne; obloha dá obrys. Když je i na ISO 100 snímek přepálený, ještě počkej.
 - **Umělé:** lampa za fotografem psa trochu prokreslí; obojek nepřepaluj.
 
 ### S bleskem

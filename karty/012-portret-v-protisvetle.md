@@ -37,7 +37,7 @@ Zářivý obrys vlasů a jemná tvář v teplém večerním světle.
 ### S bleskem
 <img src="../kresby/012-blesk.svg" alt="Plán světla s bleskem: Portrét v protisvětle" width="460">
 
-- **Blesk:** jen jemně, aby zůstala nálada. HSS, TTL −2 EV, přímo z foťáku.
+- **Blesk:** jen jemně, aby zůstala nálada, a zblízka (do 2 m). HSS, TTL −2 EV, přímo z foťáku.
 
 ## Kompozice
 **Hlavní:** hlava na třetině proti tmavšímu pozadí, ať obrys svítí.

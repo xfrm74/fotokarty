@@ -37,7 +37,7 @@ stav: navrh
 ### S bleskem
 <img src="../kresby/015-blesk.svg" alt="Plán světla s bleskem: Parťák na stezce" width="460">
 
-- **Blesk:** vyjasní postavy zezadu nebo ve stínu lesa. TTL −1,7 EV; na slunci s časem 1/500 zapni HSS.
+- **Blesk:** jen ve stínu lesa a do 3 m: 1/160 s bez HSS, TTL −1 EV, parťák se na chvíli zastaví. Na slunci vypni.
 
 ## Kompozice
 **Hlavní:** postava na třetině, stezka vede oko a před nimi je prostor.

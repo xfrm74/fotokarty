@@ -2,7 +2,7 @@
 <title>164 Plán světla s bleskem: běžící děti</title>
 <desc>Slunce za zády fotografa šikmo; s bleskem jen jemné vyjasnění.</desc>
 <rect width="600" height="420" rx="10" fill="#fbf7ee"/>
-<defs><linearGradient id="g0" gradientUnits="userSpaceOnUse" x1="88" y1="302" x2="330" y2="130"><stop offset="0" stop-color="#d97c14" stop-opacity="0.42"/><stop offset="1" stop-color="#d97c14" stop-opacity="0.04"/></linearGradient><linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="268" y1="308" x2="320" y2="170"><stop offset="0" stop-color="#2463c9" stop-opacity="0.34"/><stop offset="1" stop-color="#2463c9" stop-opacity="0.04"/></linearGradient></defs>
+<defs><linearGradient id="g0" gradientUnits="userSpaceOnUse" x1="88" y1="302" x2="330" y2="130"><stop offset="0" stop-color="#d97c14" stop-opacity="0.42"/><stop offset="1" stop-color="#d97c14" stop-opacity="0.04"/></linearGradient></defs>
 <path d="M105.8 320.0C105.8 328.2 102.6 337.9 97.8 344.6C93.0 351.2 84.7 357.2 76.9 359.8C69.1 362.3 58.9 362.3 51.1 359.8C43.3 357.2 35.0 351.2 30.2 344.6C25.4 337.9 22.2 328.2 22.2 320.0C22.2 311.8 25.4 302.1 30.2 295.4C35.0 288.8 43.3 282.8 51.1 280.2C58.9 277.7 69.1 277.7 76.9 280.2C84.7 282.8 93.0 288.8 97.8 295.4C102.6 302.1 105.8 311.8 105.8 320.0Z" fill="#ffd36b" fill-opacity="0.22"/>
 <path d="M85.9 321.0C85.6 325.4 82.9 329.0 80.6 332.4C78.3 335.8 76.1 340.0 72.0 341.4C67.9 342.7 60.4 342.0 56.2 340.5C52.1 339.1 49.8 336.0 47.2 332.8C44.6 329.5 41.1 325.3 40.8 321.0C40.4 316.8 42.4 311.1 45.2 307.4C48.0 303.8 53.1 300.5 57.5 299.0C62.0 297.4 67.9 297.1 72.0 298.2C76.1 299.4 79.8 302.3 82.1 306.1C84.4 309.9 86.1 316.6 85.9 321.0Z" fill="#ffdf9c" stroke="none" stroke-width="0" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M85.9 321.0C85.6 325.4 82.9 329.0 80.6 332.4C78.3 335.8 76.1 340.0 72.0 341.4C67.9 342.7 60.4 342.0 56.2 340.5C52.1 339.1 49.8 336.0 47.2 332.8C44.6 329.5 41.1 325.3 40.8 321.0C40.4 316.8 42.4 311.1 45.2 307.4C48.0 303.8 53.1 300.5 57.5 299.0C62.0 297.4 67.9 297.1 72.0 298.2C76.1 299.4 79.8 302.3 82.1 306.1C84.4 309.9 86.1 316.6 85.9 321.0Z" fill="none" stroke="#d97c14" stroke-width="3" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
@@ -143,14 +143,10 @@
 <path d="M268.8 317.7C268.7 317.1 268.3 315.8 268.1 313.6C267.8 311.4 267.4 306.2 267.2 304.7" fill="none" stroke="#2463c9" stroke-width="0.9900000000000001" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M278.0 317.7C278.9 316.6 281.7 313.1 283.4 311.1C285.2 309.2 287.6 306.8 288.4 305.9" fill="none" stroke="#2463c9" stroke-width="2.2" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M279.4 319.5C280.1 318.5 281.8 315.3 283.2 313.1C284.6 310.8 287.1 307.3 287.9 306.1" fill="none" stroke="#2463c9" stroke-width="0.9900000000000001" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M268.0 308.0L380.8 192.9Q323.6 160.3 259.2 147.1Z" fill="url(#g1)"/>
-<path d="M266.8 300.9C268.7 292.4 274.4 266.5 277.9 249.9C281.4 233.2 286.3 209.3 288.0 201.1" fill="none" stroke="#2463c9" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 8"/>
-<path d="M288.1 200.6C288.3 201.5 288.7 204.3 289.4 206.0C290.1 207.8 291.8 210.3 292.3 211.1" fill="none" stroke="#2463c9" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M289.7 198.8C289.7 199.8 289.5 202.5 289.9 204.8C290.3 207.2 291.7 211.6 292.0 213.0" fill="none" stroke="#2463c9" stroke-width="1.08" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M289.1 201.0C288.3 201.8 286.2 204.3 284.5 205.8C282.8 207.2 280.0 209.1 279.1 209.7" fill="none" stroke="#2463c9" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M286.4 201.7C286.0 201.9 285.2 202.2 284.1 203.4C283.1 204.6 280.7 207.9 280.1 208.8" fill="none" stroke="#2463c9" stroke-width="1.08" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="176" font-size="19" fill="#2463c9" text-anchor="start" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">v HSS dosvítí</text>
+<text x="40" y="200" font-size="19" fill="#2463c9" text-anchor="start" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">jen do 1,5 m</text>
 <rect x="14" y="380" width="572" height="30" rx="8" fill="#2463c9" fill-opacity="0.1"/>
-<text x="300.0" y="401" font-size="19" fill="#2463c9" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">HSS · TTL −1,7 EV · jeden snímek, ne série</text>
+<text x="300.0" y="401" font-size="19" fill="#2463c9" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">blesk vypnout: na tuhle dálku nedosvítí</text>
 <rect x="14" y="12" width="158" height="34" rx="17" fill="#2463c9"/>
 <text x="93.0" y="36" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="middle">S BLESKEM</text>
 <text x="586" y="34" font-size="17" fill="#8b8272" text-anchor="end" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">pohled shora</text>

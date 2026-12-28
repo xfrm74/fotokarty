@@ -4,8 +4,8 @@ nazev: Široké panorama z hřebene
 tema: Na treku
 rezim: M
 clona: f/8
-cas: 1/500
-iso: auto, max 400
+cas: 1/250
+iso: auto, max 1600
 ohnisko: 20–35 mm
 ostreni: AF-S, bod M, na třetinu hloubky
 svetlo: nízké slunce z boku
@@ -19,9 +19,9 @@ stav: navrh
 ## Nastavení
 | Volba | Hodnota |
 |---|---|
-| Režim | M, ISO auto, max 400 |
+| Režim | M, ISO auto, max 1600 |
 | Clona | f/8 |
-| Čas | 1/500 s |
+| Čas | 1/250 s |
 | Ohnisko | 20–35 mm |
 | Ostření | AF-S, bod M, na třetinu hloubky |
 | Bílá | Denní světlo |
@@ -37,7 +37,7 @@ stav: navrh
 ### S bleskem
 <img src="../kresby/013-blesk.svg" alt="Plán světla s bleskem: Široké panorama z hřebene" width="460">
 
-- **Blesk:** jen pro blízké popředí (kámen, květy) do 2–3 m. TTL −2 EV, čas 1/160. Hory nedosvítí.
+- **Blesk:** jen za šera a pro popředí do 2–3 m: TTL −2 EV, 1/160 s. Na slunci by 1/160 přepálila. Hory nedosvítí.
 
 ## Kompozice
 **Hlavní:** tři plány: popředí, hřebeny, nebe; horizont na horní třetině.

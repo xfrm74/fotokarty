@@ -135,7 +135,7 @@
 <path d="M291.0 222.8C291.0 223.9 291.1 227.2 290.8 229.3C290.6 231.4 289.6 234.4 289.4 235.5" fill="none" stroke="#2463c9" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M293.4 223.4C292.7 224.1 290.0 225.8 289.1 227.5C288.1 229.3 287.9 232.8 287.7 233.8" fill="none" stroke="#2463c9" stroke-width="1.08" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="14" y="380" width="572" height="30" rx="8" fill="#2463c9" fill-opacity="0.1"/>
-<text x="300.0" y="401" font-size="19" fill="#2463c9" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">TTL −1,7 EV · HSS, když čas pod 1/160</text>
+<text x="300.0" y="401" font-size="19" fill="#2463c9" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">1/160 s · TTL −1,7 EV</text>
 <rect x="14" y="12" width="158" height="34" rx="17" fill="#2463c9"/>
 <text x="93.0" y="36" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="middle">S BLESKEM</text>
 <text x="586" y="34" font-size="17" fill="#8b8272" text-anchor="end" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">pohled shora</text>

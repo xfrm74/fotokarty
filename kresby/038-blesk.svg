@@ -2,7 +2,7 @@
 <title>038 Plán světla s bleskem: otřepávání z vody</title>
 <desc>Slunce šikmo zezadu rozsvítí kapky; s bleskem jen jemné vyjasnění hlavy.</desc>
 <rect width="600" height="420" rx="10" fill="#fbf7ee"/>
-<defs><linearGradient id="g0" gradientUnits="userSpaceOnUse" x1="90" y1="116" x2="290" y2="170"><stop offset="0" stop-color="#d97c14" stop-opacity="0.42"/><stop offset="1" stop-color="#d97c14" stop-opacity="0.04"/></linearGradient><linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="292" y1="306" x2="306" y2="208"><stop offset="0" stop-color="#2463c9" stop-opacity="0.36"/><stop offset="1" stop-color="#2463c9" stop-opacity="0.04"/></linearGradient></defs>
+<defs><linearGradient id="g0" gradientUnits="userSpaceOnUse" x1="90" y1="116" x2="290" y2="170"><stop offset="0" stop-color="#d97c14" stop-opacity="0.42"/><stop offset="1" stop-color="#d97c14" stop-opacity="0.04"/></linearGradient></defs>
 <path d="M445.1 55.1L449.1 62.0" fill="none" stroke="#2e2a27" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M431.7 56.8L450.8 71.6" fill="none" stroke="#2e2a27" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M422.3 56.0L450.1 85.4" fill="none" stroke="#2e2a27" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/>
@@ -243,14 +243,10 @@
 <path d="M294.6 316.4C294.6 315.4 295.0 312.5 294.5 310.5C294.1 308.6 292.3 305.6 291.8 304.6" fill="none" stroke="#2463c9" stroke-width="0.9900000000000001" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M306.5 313.7C307.1 312.8 308.6 310.1 309.9 307.8C311.2 305.5 313.4 301.4 314.1 300.2" fill="none" stroke="#2463c9" stroke-width="2.2" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M305.2 314.0C306.1 313.0 309.0 310.1 310.2 307.9C311.4 305.7 312.0 301.8 312.4 300.6" fill="none" stroke="#2463c9" stroke-width="0.9900000000000001" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M292.0 306.0L355.5 215.1Q307.0 201.1 256.5 200.9Z" fill="url(#g1)"/>
-<path d="M291.8 300.0C292.8 293.4 295.8 273.0 297.4 260.1C299.0 247.3 300.5 229.1 301.2 222.9" fill="none" stroke="#2463c9" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 8"/>
-<path d="M301.6 221.9C301.9 222.9 302.8 226.0 303.6 228.0C304.5 230.0 306.4 232.9 306.9 233.8" fill="none" stroke="#2463c9" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M302.8 221.1C303.3 222.4 304.9 226.8 305.7 228.9C306.6 231.0 307.7 233.0 308.0 233.8" fill="none" stroke="#2463c9" stroke-width="1.08" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M301.1 222.6C300.7 223.4 300.1 225.4 299.1 227.2C298.1 229.0 295.7 232.4 295.1 233.4" fill="none" stroke="#2463c9" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M300.8 221.0C300.4 222.0 299.8 225.2 298.6 226.9C297.4 228.6 294.3 230.4 293.5 231.1" fill="none" stroke="#2463c9" stroke-width="1.08" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="290" font-size="19" fill="#2463c9" text-anchor="start" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">v HSS dosvítí</text>
+<text x="40" y="314" font-size="19" fill="#2463c9" text-anchor="start" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">jen do 1,5 m</text>
 <rect x="14" y="380" width="572" height="30" rx="8" fill="#2463c9" fill-opacity="0.1"/>
-<text x="300.0" y="401" font-size="19" fill="#2463c9" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">HSS · TTL −1,7 EV · jednotlivé snímky</text>
+<text x="300.0" y="401" font-size="19" fill="#2463c9" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">blesk vypnout: na tuhle dálku nedosvítí</text>
 <rect x="14" y="12" width="158" height="34" rx="17" fill="#2463c9"/>
 <text x="93.0" y="36" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="middle">S BLESKEM</text>
 <text x="586" y="34" font-size="17" fill="#8b8272" text-anchor="end" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">pohled shora</text>
