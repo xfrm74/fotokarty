@@ -1,6 +1,12 @@
 # Návrhy kresby pro kartu 009
 Zatím neschváleno, karty tyto obrázky nepoužívají.
 
+## 4. Kresba podle proporčních pravidel
+![Kánon](009-kanon.jpg)
+
+Postava je spočítaná z pravidel (oči v polovině hlavy, obličej na třetiny, na šířku pět očí,
+ramena 2,5 šířky hlavy). `python3 kanon.py` (vedle `skica.py` a `tus.py`).
+
 ## 3. Kresba tuší
 ![Tuš](009-tus.jpg)
 
