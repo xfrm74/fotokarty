@@ -14,7 +14,7 @@ stav: navrh
 # 008 Portrét psa zblízka
 Hlava psa s živýma očima na hladkém pozadí.
 
-<img src="../kresby/008-scena.svg" alt="Scéna: Portrét psa zblízka" width="460">
+<img src="../kresby/008-scena.jpg" alt="Scéna: Portrét psa zblízka" width="460">
 
 ## Nastavení
 | Volba | Hodnota |

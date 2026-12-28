@@ -14,7 +14,7 @@ stav: navrh
 # 011 Skupinová fotka venku
 Všichni jsou vidět, ostří a nemhouří oči.
 
-<img src="../kresby/011-scena.svg" alt="Scéna: Skupinová fotka venku" width="460">
+<img src="../kresby/011-scena.jpg" alt="Scéna: Skupinová fotka venku" width="460">
 
 ## Nastavení
 | Volba | Hodnota |
