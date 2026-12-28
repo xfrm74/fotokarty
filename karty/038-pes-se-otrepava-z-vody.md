@@ -37,7 +37,7 @@ Hlava se točí, uši letí a kolem je vějíř kapek.
 ### S bleskem
 <img src="../kresby/038-blesk.svg" alt="Plán světla s bleskem: Pes se otřepává z vody" width="460">
 
-- **Blesk:** jen na vyjasnění hlavy: HSS, TTL −1,7 EV. V sérii ho blesk nestíhá, foť po jednom.
+- **Blesk:** vypni. Ze 3–4 m v HSS nedosvítí a blíž by tě pes postříkal.
 
 ## Kompozice
 **Hlavní:** hlava na horní třetině, kolem místo pro kapky.

@@ -143,9 +143,9 @@ def k038():
         s.text(380, 290, "3–4 m, mimo sprchu", 19, SEDA)
         if blesk:
             s.blesk(298, 334, -100)
-            s.kuzel((292, 306), (306, 208), 100, BLESK, .36)
-            s.sipka((292, 300), (302, 222), BLESK, 2.4, dash="9 8")
-            s.nastaveni("HSS · TTL −1,7 EV · jednotlivé snímky")
+            s.text(40, 290, "v HSS dosvítí", 19, BLESK)
+            s.text(40, 314, "jen do 1,5 m", 19, BLESK)
+            s.nastaveni("blesk vypnout: na tuhle dálku nedosvítí")
 
     plan("038", "otřepávání z vody", "Slunce šikmo zezadu rozsvítí kapky; s bleskem jen jemné vyjasnění hlavy.", p, seed=26)
 
@@ -219,7 +219,7 @@ def k040():
             s.kuzel((70, 210), (270, 176), 130, BLESK, .3)
             s.sipka((232, 304), (72, 218), BLESK, 2.6)
             s.sipka((74, 206), (226, 180), BLESK, 2.6, dash="9 8")
-            s.nastaveni("jen odrazem · nikdy přímo na lesk · 1/160 s")
+            s.nastaveni("jen odrazem · ISO 400–800 · 1/160 s")
         else:
             for x, d in ((86, 1), (514, -1)):
                 s.tvar(s.ovalm(x, 250, 22, 22), "#ffdf9c", 3, SVETLO)
@@ -311,7 +311,7 @@ def k043():
             s.sipka((274, 304), (316, 214), BLESK, 2.4, dash="9 8")
             s.text(40, 300, "jen do stínu", 19, BLESK)
             s.text(40, 324, "tváře", 19, BLESK)
-            s.nastaveni("HSS · TTL −2 EV")
+            s.nastaveni("1/160 s · TTL −2 EV · do 3 m")
 
     plan("043", "ráno v bivaku", "Nízké ranní slunce z boku; s bleskem jen lehké vyjasnění tváře.", p, seed=34)
 
@@ -341,15 +341,15 @@ def k048():
             s.koncetina([(x, 292), (x + d, 330), (x + d * 1.4, 368)], [18, 14, 10], f)
         s.koncetina([(x, 228), (x + 2, 262), (x, 296)], [32, 34, 30], "#c9604f")
         s.tvar(s.ovalm(x, 202, 22, 26), "#8a6f4d", 2.6)
-        s.fotak(150, 250, 0, "foťák na stativu", 6, -74)
+        s.fotak(150, 250, 0, "foťák na stativu", 6, -40)
         stativ(s, 142, 272)
         s.cara((190, 366), (420, 366), SEDA, 1.4, dash="6 7")
-        s.text(304, 356, "3–6 m", 19, SEDA, "middle")
+        s.text(304, 356, "do 3 m" if blesk else "3–6 m", 19, SEDA, "middle")
         if blesk:
             s.blesk(148, 218, 4)
             s.kuzel((176, 219), (400, 232), 110, BLESK, .34)
             s.sipka((188, 219), (390, 228), BLESK, 2.4, dash="9 8")
-            s.nastaveni("HSS · TTL −1 EV · jen když jsi tváří k foťáku")
+            s.nastaveni("ve stínu do 3 m · 1/160 s · čelem k foťáku")
 
     plan("048", "autoportrét", "Foťák na stativu, slunce z boku; s bleskem vyjasnění z foťáku.", p, "pohled z boku", seed=36)
 
@@ -382,7 +382,7 @@ def k127():
             s.blesk(326, 336, -114)
             s.kuzel((316, 310), (290, 214), 90, BLESK, .34)
             s.sipka((314, 304), (292, 222), BLESK, 2.4, dash="9 8")
-            s.nastaveni("TTL −1,7 EV · HSS, když čas pod 1/160")
+            s.nastaveni("1/160 s · TTL −1,7 EV")
 
     plan("127", "portrét ve stínu", "Na kraji stínu čelem k otevřené obloze; s bleskem jen jiskra v očích.", p, seed=38)
 
@@ -424,9 +424,9 @@ def k164():
         s.text(420, 210, "běží k vám", 19)
         if blesk:
             s.blesk(268, 336, -90)
-            s.kuzel((268, 308), (320, 170), 130, BLESK, .34)
-            s.sipka((268, 302), (288, 200), BLESK, 2.4, dash="9 8")
-            s.nastaveni("HSS · TTL −1,7 EV · jeden snímek, ne série")
+            s.text(40, 176, "v HSS dosvítí", 19, BLESK)
+            s.text(40, 200, "jen do 1,5 m", 19, BLESK)
+            s.nastaveni("blesk vypnout: na tuhle dálku nedosvítí")
 
     plan("164", "běžící děti", "Slunce za zády fotografa šikmo; s bleskem jen jemné vyjasnění.", p, seed=40)
 

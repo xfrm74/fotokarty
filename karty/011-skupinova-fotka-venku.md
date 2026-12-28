@@ -31,13 +31,13 @@ Všichni jsou vidět, ostří a nemhouří oči.
 ### Bez blesku
 <img src="../kresby/011-svetlo.svg" alt="Plán světla bez blesku: Skupinová fotka venku" width="460">
 
-- **Přirozené:** nejlepší je otevřený stín. Na slunci postav skupinu tak, aby jí svítilo šikmo do zad.
+- **Přirozené:** nejlepší je otevřený stín. Na slunci postav skupinu tak, aby jí svítilo šikmo do zad a zkrať čas na 1/1000.
 - **Umělé:** nepoužívá se.
 
 ### S bleskem
 <img src="../kresby/011-blesk.svg" alt="Plán světla s bleskem: Skupinová fotka venku" width="460">
 
-- **Blesk:** vyjasní tváře v protisvětle. TT350S na foťáku, TTL −1 EV. Buď f/11 a 1/160, nebo HSS; na 4–6 m je výkon v HSS slabý.
+- **Blesk:** jen ve stínu a do 3–4 m: f/8, 1/160 s bez HSS, TTL −1 EV. Dál nedosvítí a na plném slunci by 1/160 přepálila.
 
 ## Kompozice
 **Hlavní:** dvě řady do mírného oblouku, hlavy v různé výšce, okraj po stranách.
@@ -55,4 +55,4 @@ Všichni jsou vidět, ostří a nemhouří oči.
 - **Mhouření.** Otoč skupinu zády ke slunci.
 
 ## Tip
-Na samospoušť dej foťák na stativ, nastav interval a zařaď se bez spěchu.
+Na samospoušť dej foťák na stativ, nastav interval a zařaď se bez spěchu. S bleskem přepni v intervalu závěrku na mechanickou.

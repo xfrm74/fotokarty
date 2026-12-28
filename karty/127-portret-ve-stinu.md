@@ -37,7 +37,7 @@ Na kraji stínu je tvář měkce osvícená a nikdo nemhouří.
 ### S bleskem
 <img src="../kresby/127-blesk.svg" alt="Plán světla s bleskem: Portrét ve stínu" width="460">
 
-- **Blesk:** jen jiskra do očí: TTL −1,7 EV.
+- **Blesk:** jen jiskra do očí: 1/160 s bez HSS, TTL −1,7 EV.
 
 ## Kompozice
 **Hlavní:** oči na horní třetině, prosluněné listí daleko vzadu.

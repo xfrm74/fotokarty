@@ -31,7 +31,7 @@ Hlava psa s živýma očima na hladkém pozadí.
 ### Bez blesku
 <img src="../kresby/008-svetlo.svg" alt="Plán světla bez blesku: Portrét psa zblízka" width="460">
 
-- **Přirozené:** otevřený stín nebo velké okno z boku pod 45°; oko musí mít odlesk.
+- **Přirozené:** otevřený stín nebo velké okno z boku pod 45°; oko musí mít odlesk. Na přímém slunci zkrať čas na 1/1000.
 - **Umělé:** lampa oči nenahradí okno, ale pomůže jako slabé zadní světlo na srst.
 
 ### S bleskem
@@ -52,6 +52,7 @@ Hlava psa s živýma očima na hladkém pozadí.
 ## Nejde to?
 - **Ostrý čenich, neostré oči.** Zkontroluj, že rámeček sedí na oku; přivři na f/8.
 - **Černý pes bez kresby.** Korekce +0,3 až +0,7 EV a boční světlo.
+- **Večer pod lampou.** Dej čas 1/250, jinak ISO narazí na strop.
 - **Pes odvrací hlavu.** Couvni, zoomuj na delší ohnisko a počkej.
 
 ## Tip

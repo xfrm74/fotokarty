@@ -5,7 +5,7 @@ tema: Pes, lidé, doma
 rezim: M
 clona: f/8
 cas: 1/4
-iso: 100
+iso: 100, s bleskem 400–800
 ohnisko: 50–70 mm
 ostreni: AF-S, jedna oblast
 svetlo: dvě lampy pod 45°
@@ -19,7 +19,7 @@ Stará fotografie přefocená rovně, bez odlesků a v původní barvě.
 ## Nastavení
 | Volba | Hodnota |
 |---|---|
-| Režim | M, ISO 100 |
+| Režim | M, ISO 100 (s bleskem 400–800) |
 | Clona | f/8 |
 | Čas | 1/4 s na stativu (s bleskem 1/160 s) |
 | Ohnisko | 50–70 mm |

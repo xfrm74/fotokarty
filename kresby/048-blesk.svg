@@ -90,7 +90,7 @@
 <path d="M154.6 259.6C152.9 259.2 147.4 257.2 144.6 257.0C141.8 256.7 138.9 257.8 137.7 257.9" fill="none" stroke="#2e2a27" stroke-width="0.7200000000000001" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M140.0 257.0C139.8 255.9 138.9 252.7 138.9 250.5C139.0 248.3 140.0 244.8 140.2 243.6" fill="none" stroke="#2e2a27" stroke-width="1.6" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M140.2 259.2C139.9 257.9 138.0 254.0 138.0 251.4C138.0 248.8 140.0 244.9 140.4 243.6" fill="none" stroke="#2e2a27" stroke-width="0.7200000000000001" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="156" y="176" font-size="19" fill="#2e2a27" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">foťák na stativu</text>
+<text x="156" y="210" font-size="19" fill="#2e2a27" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">foťák na stativu</text>
 <path d="M142.3 272.7C140.3 280.7 134.1 304.1 130.6 320.4C127.0 336.7 122.6 362.2 121.0 370.6" fill="none" stroke="#2e2a27" stroke-width="3" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M142.6 271.5C140.6 279.7 134.2 304.5 130.4 320.8C126.5 337.1 121.2 361.3 119.4 369.4" fill="none" stroke="#2e2a27" stroke-width="1.35" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M143.0 272.3C143.0 280.5 143.4 305.5 143.2 321.6C142.9 337.7 141.7 361.0 141.5 368.9" fill="none" stroke="#2e2a27" stroke-width="3" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
@@ -98,7 +98,7 @@
 <path d="M141.7 271.5C143.5 280.0 148.9 306.0 152.7 322.2C156.4 338.4 162.2 361.0 164.2 368.8" fill="none" stroke="#2e2a27" stroke-width="3" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M142.6 270.6C144.1 279.1 148.2 304.8 151.8 321.6C155.4 338.4 162.1 362.9 164.2 371.2" fill="none" stroke="#2e2a27" stroke-width="1.35" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M189.0 367.2C208.2 367.1 265.7 367.0 304.3 367.0C342.8 367.0 400.8 367.0 420.1 367.0" fill="none" stroke="#8b8272" stroke-width="1.4" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
-<text x="304" y="356" font-size="19" fill="#8b8272" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">3–6 m</text>
+<text x="304" y="356" font-size="19" fill="#8b8272" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">do 3 m</text>
 <path d="M128.7 207.6L144.6 208.7L143.4 226.7L127.4 225.6Z" fill="#aebfe0" stroke="none" stroke-width="0" stroke-opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M128.9 206.6C130.2 207.0 134.1 209.1 136.8 209.3C139.4 209.5 143.5 208.2 144.8 207.9" fill="none" stroke="#2463c9" stroke-width="2.2" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M130.2 208.4C131.5 208.6 135.1 209.3 137.7 209.6C140.2 209.8 144.1 209.7 145.4 209.7" fill="none" stroke="#2463c9" stroke-width="0.9900000000000001" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -132,7 +132,7 @@
 <path d="M389.7 227.1C388.8 226.5 385.9 224.5 384.0 223.4C382.0 222.4 379.0 221.3 378.0 220.9" fill="none" stroke="#2463c9" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M389.4 227.0C388.8 226.6 387.9 225.7 386.1 224.8C384.3 223.8 379.9 221.9 378.6 221.3" fill="none" stroke="#2463c9" stroke-width="1.08" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="14" y="380" width="572" height="30" rx="8" fill="#2463c9" fill-opacity="0.1"/>
-<text x="300.0" y="401" font-size="19" fill="#2463c9" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">HSS · TTL −1 EV · jen když jsi tváří k foťáku</text>
+<text x="300.0" y="401" font-size="19" fill="#2463c9" text-anchor="middle" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">ve stínu do 3 m · 1/160 s · čelem k foťáku</text>
 <rect x="14" y="12" width="158" height="34" rx="17" fill="#2463c9"/>
 <text x="93.0" y="36" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="middle">S BLESKEM</text>
 <text x="586" y="34" font-size="17" fill="#8b8272" text-anchor="end" stroke="#fbf7ee" stroke-width="5" paint-order="stroke">pohled z boku</text>

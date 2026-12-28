@@ -37,7 +37,7 @@ Pes na bílém sněhu, který zůstane bílý, a srst s kresbou.
 ### S bleskem
 <img src="../kresby/037-blesk.svg" alt="Plán světla s bleskem: Pes ve sněhu" width="460">
 
-- **Blesk:** jen pro lesk v očích a kresbu v tmavé srsti. HSS, TTL −2 EV. Když sněží, blesk vypni, vločky by se rozsvítily.
+- **Blesk:** jen pro lesk v očích zblízka, do 1,5 m. HSS, TTL −2 EV. Když sněží, blesk vypni, vločky by se rozsvítily.
 
 ## Kompozice
 **Hlavní:** pes na třetině, před ním volný sníh.

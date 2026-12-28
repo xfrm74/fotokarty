@@ -37,7 +37,7 @@ Pes v plném běhu, ostrý, ideálně se všemi tlapami nad zemí.
 ### S bleskem
 <img src="../kresby/007-blesk.svg" alt="Plán světla s bleskem: Pes v běhu" width="460">
 
-- **Blesk:** jen když chceš prokreslit stinnou stranu a lesk v očích na pár metrů. HSS, TTL −1,7 EV, jednotlivé snímky; sérii blesk nestíhá. Psa, kterého ruší, nebleskej.
+- **Blesk:** vypni. Na psa v běhu je potřeba HSS a ta dosvítí sotva na 1,5 m.
 
 ## Kompozice
 **Hlavní:** volný prostor před psem, foťák v úrovni jeho očí.
