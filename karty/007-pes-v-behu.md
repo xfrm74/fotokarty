@@ -28,11 +28,16 @@ Pes v plném běhu, ostrý, ideálně se všemi tlapami nad zemí.
 | Formát | RAW, sériové snímání Hi |
 
 ## Světlo
-<img src="../kresby/007-svetlo.svg" alt="Plán světla: Pes v běhu" width="460">
+### Bez blesku
+<img src="../kresby/007-svetlo.svg" alt="Plán světla bez blesku: Pes v běhu" width="460">
 
 - **Přirozené:** slunce za zády a mírně z boku dá psovi lesk v očích a krátký čas; pod mrakem je světlo měkké a také funguje.
 - **Umělé:** nepoužívá se.
-- **Blesk:** ne. Série by blesk nestíhala a psa může rušit.
+
+### S bleskem
+<img src="../kresby/007-blesk.svg" alt="Plán světla s bleskem: Pes v běhu" width="460">
+
+- **Blesk:** jen když chceš prokreslit stinnou stranu a lesk v očích na pár metrů. HSS, TTL −1,7 EV, jednotlivé snímky; sérii blesk nestíhá. Psa, kterého ruší, nebleskej.
 
 ## Kompozice
 **Hlavní:** volný prostor před psem, foťák v úrovni jeho očí.

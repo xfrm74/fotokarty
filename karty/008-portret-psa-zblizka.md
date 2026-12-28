@@ -28,11 +28,16 @@ Hlava psa s živýma očima na hladkém pozadí.
 | Formát | RAW |
 
 ## Světlo
-<img src="../kresby/008-svetlo.svg" alt="Plán světla: Portrét psa zblízka" width="460">
+### Bez blesku
+<img src="../kresby/008-svetlo.svg" alt="Plán světla bez blesku: Portrét psa zblízka" width="460">
 
 - **Přirozené:** otevřený stín nebo velké okno z boku pod 45°; oko musí mít odlesk.
 - **Umělé:** lampa oči nenahradí okno, ale pomůže jako slabé zadní světlo na srst.
-- **Blesk:** raději ne. Když je tma, TT350S do bílého stropu, TTL −0,7 EV.
+
+### S bleskem
+<img src="../kresby/008-blesk.svg" alt="Plán světla s bleskem: Portrét psa zblízka" width="460">
+
+- **Blesk:** když je málo světla. TT350S otoč do bílého stropu nebo zdi, TTL −0,7 EV, čas 1/160. Nebleskej zblízka přímo do očí.
 
 ## Kompozice
 **Hlavní:** oči na horní třetině, čenich míří mírně mimo střed.

@@ -28,11 +28,16 @@ stav: navrh
 | Formát | RAW |
 
 ## Světlo
-<img src="../kresby/015-svetlo.svg" alt="Plán světla: Parťák na stezce" width="460">
+### Bez blesku
+<img src="../kresby/015-svetlo.svg" alt="Plán světla bez blesku: Parťák na stezce" width="460">
 
 - **Přirozené:** boční světlo oddělí postavu od krajiny; v poledne hledej okraj lesa nebo foť proti tmavšímu svahu.
 - **Umělé:** nepoužívá se.
-- **Blesk:** obvykle ne. Ve stínu lesa TT350S TTL −1,7 EV, do 1/160 s nebo s HSS.
+
+### S bleskem
+<img src="../kresby/015-blesk.svg" alt="Plán světla s bleskem: Parťák na stezce" width="460">
+
+- **Blesk:** vyjasní postavy zezadu nebo ve stínu lesa. TTL −1,7 EV; na slunci s časem 1/500 zapni HSS.
 
 ## Kompozice
 **Hlavní:** postava na třetině, stezka vede oko a před nimi je prostor.

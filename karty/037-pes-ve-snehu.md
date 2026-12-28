@@ -28,11 +28,16 @@ Pes na bílém sněhu, který zůstane bílý, a srst s kresbou.
 | Formát | RAW |
 
 ## Světlo
-<img src="../kresby/037-svetlo.svg" alt="Plán světla: Pes ve sněhu" width="460">
+### Bez blesku
+<img src="../kresby/037-svetlo.svg" alt="Plán světla bez blesku: Pes ve sněhu" width="460">
 
 - **Přirozené:** nízké slunce z boku ukáže strukturu sněhu; pod mrakem je světlo měkké.
 - **Umělé:** nepoužívá se; sníh sám odráží světlo do stínů.
-- **Blesk:** ne. Vločky by se před objektivem rozsvítily.
+
+### S bleskem
+<img src="../kresby/037-blesk.svg" alt="Plán světla s bleskem: Pes ve sněhu" width="460">
+
+- **Blesk:** jen pro lesk v očích a kresbu v tmavé srsti. HSS, TTL −2 EV. Když sněží, blesk vypni, vločky by se rozsvítily.
 
 ## Kompozice
 **Hlavní:** pes na třetině, před ním volný sníh.

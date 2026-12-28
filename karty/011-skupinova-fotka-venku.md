@@ -28,11 +28,16 @@ Všichni jsou vidět, ostří a nemhouří oči.
 | Formát | RAW |
 
 ## Světlo
-<img src="../kresby/011-svetlo.svg" alt="Plán světla: Skupinová fotka venku" width="460">
+### Bez blesku
+<img src="../kresby/011-svetlo.svg" alt="Plán světla bez blesku: Skupinová fotka venku" width="460">
 
 - **Přirozené:** nejlepší je otevřený stín. Na slunci postav skupinu tak, aby jí svítilo šikmo do zad.
 - **Umělé:** nepoužívá se.
-- **Blesk:** na vyjasnění tváří TT350S na foťáku, TTL −1 EV. Nad 1/160 s zapni HSS; na 4–6 m je výkon v HSS slabý, pak dej f/11 a 1/160.
+
+### S bleskem
+<img src="../kresby/011-blesk.svg" alt="Plán světla s bleskem: Skupinová fotka venku" width="460">
+
+- **Blesk:** vyjasní tváře v protisvětle. TT350S na foťáku, TTL −1 EV. Buď f/11 a 1/160, nebo HSS; na 4–6 m je výkon v HSS slabý.
 
 ## Kompozice
 **Hlavní:** dvě řady do mírného oblouku, hlavy v různé výšce, okraj po stranách.

@@ -28,11 +28,16 @@ Klidný portrét s měkkým světlem, které kreslí tvar obličeje.
 | Formát | RAW |
 
 ## Světlo
-<img src="../kresby/009-svetlo.svg" alt="Plán světla: Portrét ve světle z okna" width="460">
+### Bez blesku
+<img src="../kresby/009-svetlo.svg" alt="Plán světla bez blesku: Portrét ve světle z okna" width="460">
 
 - **Přirozené:** velké okno bez přímého slunce; člověk asi 1 m od něj, natočený o 45° od foťáku.
 - **Umělé:** zhasni žárovky, ať se nemíchají barvy; na stinnou stranu dej bílou desku.
-- **Blesk:** není potřeba. Když je okno slabé, TT350S do stropu za sebou, TTL −1 EV (čas do 1/160 s).
+
+### S bleskem
+<img src="../kresby/009-blesk.svg" alt="Plán světla s bleskem: Portrét ve světle z okna" width="460">
+
+- **Blesk:** když je okno slabé nebo stinná strana černá. Hlavou do bílé zdi nebo stropu za sebou na stinné straně, TTL −1 EV, čas 1/160. Okno zůstává hlavním světlem.
 
 ## Kompozice
 **Hlavní:** bližší oko na horní třetině, pohled do volného prostoru.

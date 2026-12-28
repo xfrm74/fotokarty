@@ -28,11 +28,16 @@ stav: navrh
 | Formát | RAW |
 
 ## Světlo
-<img src="../kresby/013-svetlo.svg" alt="Plán světla: Široké panorama z hřebene" width="460">
+### Bez blesku
+<img src="../kresby/013-svetlo.svg" alt="Plán světla bez blesku: Široké panorama z hřebene" width="460">
 
 - **Přirozené:** ráno nebo k večeru, slunce asi 90° z boku; stíny dají kopcům tvar.
 - **Umělé:** nepoužívá se.
-- **Blesk:** ne, na dálku nedosvítí.
+
+### S bleskem
+<img src="../kresby/013-blesk.svg" alt="Plán světla s bleskem: Široké panorama z hřebene" width="460">
+
+- **Blesk:** jen pro blízké popředí (kámen, květy) do 2–3 m. TTL −2 EV, čas 1/160. Hory nedosvítí.
 
 ## Kompozice
 **Hlavní:** tři plány: popředí, hřebeny, nebe; horizont na horní třetině.

@@ -28,11 +28,16 @@ Zářivý obrys vlasů a jemná tvář v teplém večerním světle.
 | Formát | RAW |
 
 ## Světlo
-<img src="../kresby/012-svetlo.svg" alt="Plán světla: Portrét v protisvětle" width="460">
+### Bez blesku
+<img src="../kresby/012-svetlo.svg" alt="Plán světla bez blesku: Portrét v protisvětle" width="460">
 
 - **Přirozené:** hodina před západem, slunce za hlavou nebo šikmo za ramenem.
 - **Umělé:** bílá deska nebo světlá bunda nízko pod tváří.
-- **Blesk:** jen jemně: TT350S s HSS, TTL −2 EV. Bez HSS platí strop 1/160 s.
+
+### S bleskem
+<img src="../kresby/012-blesk.svg" alt="Plán světla s bleskem: Portrét v protisvětle" width="460">
+
+- **Blesk:** jen jemně, aby zůstala nálada. HSS, TTL −2 EV, přímo z foťáku.
 
 ## Kompozice
 **Hlavní:** hlava na třetině proti tmavšímu pozadí, ať obrys svítí.

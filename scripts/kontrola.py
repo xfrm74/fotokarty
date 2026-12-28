@@ -64,7 +64,7 @@ def main():
                 if h["stav"] not in STAVY:
                     e.append(f"neznámý stav {h['stav']}")
                 e += objektiv(h)
-                for druh in ("scena", "svetlo"):
+                for druh in ("scena", "svetlo", "blesk"):
                     if f"../kresby/{c}-{druh}.svg" not in text:
                         e.append(f"karta neodkazuje na kresbu {druh}")
         e += [f"chybí oddíl {o}" for o in ODDILY if o not in text]

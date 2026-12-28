@@ -28,11 +28,16 @@ Jedna věta, o co na fotce jde.
 | Formát | |
 
 ## Světlo
-<img src="../kresby/000-svetlo.svg" alt="Plán světla: název" width="460">
+### Bez blesku
+<img src="../kresby/000-svetlo.svg" alt="Plán světla bez blesku: název" width="460">
 
 - **Přirozené:** směr, denní doba, co s ním
 - **Umělé:** lampy, okno, odrazka
-- **Blesk:** zda ano, kam, jaký výkon; nebo proč ne
+
+### S bleskem
+<img src="../kresby/000-blesk.svg" alt="Plán světla s bleskem: název" width="460">
+
+- **Blesk:** kam, jaký výkon, kdy ho nepoužít
 
 ## Kompozice
 **Hlavní:** jeden princip.

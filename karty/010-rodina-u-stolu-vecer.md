@@ -28,11 +28,16 @@ Společná chvíle u stolu, ve které je cítit večerní atmosféra.
 | Formát | RAW |
 
 ## Světlo
-<img src="../kresby/010-svetlo.svg" alt="Plán světla: Rodina u stolu večer" width="460">
+### Bez blesku
+<img src="../kresby/010-svetlo.svg" alt="Plán světla bez blesku: Rodina u stolu večer" width="460">
 
 - **Přirozené:** večer žádné, případně zbytek modré z okna v pozadí.
 - **Umělé:** lampa nad stolem je hlavní světlo; může být vidět v záběru, zhasni jen ostré bodovky za zády lidí.
-- **Blesk:** ano, když je tma: TT350S hlavou do bílého stropu mírně za sebe, TTL −1 EV. Oranžový filtr na blesk sladí barvu s lampou.
+
+### S bleskem
+<img src="../kresby/010-blesk.svg" alt="Plán světla s bleskem: Rodina u stolu večer" width="460">
+
+- **Blesk:** když je tma. Hlavou do bílého stropu mírně za sebe, TTL −1 EV. Oranžový filtr na blesku sladí barvu s lampou.
 
 ## Kompozice
 **Hlavní:** stůl jako popředí, hlavy v oblouku, nikdo nezakrývá druhého.

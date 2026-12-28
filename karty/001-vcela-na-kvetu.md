@@ -28,11 +28,16 @@ Včela zblízka při sběru, s ostrým okem a klidným pozadím.
 | Formát | RAW |
 
 ## Světlo
-<img src="../kresby/001-svetlo.svg" alt="Plán světla: Včela na květu" width="460">
+### Bez blesku
+<img src="../kresby/001-svetlo.svg" alt="Plán světla bez blesku: Včela na květu" width="460">
 
 - **Přirozené:** slunce z boku až šikmo zezadu prokreslí křídla a chloupky; nejlepší je dopoledne, kdy jsou včely činné a světlo není tak tvrdé.
 - **Umělé:** bílý papír nebo odrazka naproti slunci zesvětlí stinnou stranu.
-- **Blesk:** nejdřív ne. Ve stínu TT350S s HSS, hlavou mírně dolů přes bílý papír, TTL −1 EV.
+
+### S bleskem
+<img src="../kresby/001-blesk.svg" alt="Plán světla s bleskem: Včela na květu" width="460">
+
+- **Blesk:** přisvětlí stinnou stranu i na ostrém slunci. TT350S na foťáku, HSS, TTL −1 EV, hlava mírně dolů a před ní kousek bílého papíru. Zblízka může objektiv blesk stínit, zkontroluj to na snímku.
 
 ## Kompozice
 **Hlavní:** oko na horní třetině, pozadí co nejdál za květem.
