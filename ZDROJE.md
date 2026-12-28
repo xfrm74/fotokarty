@@ -3,23 +3,27 @@
 Všechny texty a kresby v tomto repozitáři jsou vlastní. Kresby vznikly skriptem `scripts/kresby_pilot.py`; žádná předloha nebyla zkopírována ani obkreslena.
 
 ## Historické předlohy
-**Stav ověření: zatím neověřeno.** Stránky sbírek nebyly z prostředí, kde příručka vznikala, dostupné, takže tu nejsou odkazy ani licence. Principy níže vycházejí z obecné znalosti těchto děl.
+Licence a záznamy ověřeny 28. 12. 2026. Předlohy slouží jen ke studiu principů; při kreslení pilotu nebyly skeny prohlíženy, principy vycházejí z obecné znalosti těchto autorů.
 
-| Autor a dílo | Princip přenesený do kreseb | Odkaz a licence |
+| Předloha | Princip v kresbách | Co uvádí zdroj o právech |
 |---|---|---|
-| Leonardo da Vinci, studie světla a stínu | stín šrafami na straně od světla | doplnit |
-| Rembrandt, skici s bočním světlem | portrét u okna, světlý trojúhelník na stinné tváři | doplnit |
-| Albrecht Dürer, kresby perspektivního rámu | rámeček záběru s mřížkou třetin | doplnit |
-| Hokusai, Manga a krajiny | vrstvy hřebenů, úhlopříčky, rámování | doplnit |
-| A. W. Dow, *Composition* (1899) | rozvržení ploch a tónů ve třech plánech | doplnit |
-| H. P. Robinson, *Pictorial Effect in Photography* (1869) | trojúhelníkové a diagonální schéma | doplnit |
+| Leonardo da Vinci, [*Trattato della pittura*, vyd. 1651](https://archive.org/details/gri_33125008484301) (Getty Research Institute) | světlo a stín na tělese, šrafy na odvrácené straně | `NOT_IN_COPYRIGHT` |
+| Rembrandt, [*Self-Portrait Etching at a Window*, 1648](https://www.artic.edu/artworks/181616) (Art Institute of Chicago) | boční světlo od okna, šerosvit | `is_public_domain: true` |
+| Albrecht Dürer, [*Underweysung der Messung*, vyd. 1538](https://archive.org/details/mma_underweysung_der_messung_nurenberg_1538_336657) (sken Met) | rámeček a mřížka | záznam odkazuje jen na podmínky Met; dílo je volné stářím (autor † 1528) |
+| Hokusai, [*Manga*](https://archive.org/details/hokusaimangav5katsa) (Smithsonian Libraries) | živá zkratka figury a zvířete | „Public domain“ |
+| Hokusai, [*Velká vlna u Kanagawy*](https://www.artic.edu/artworks/24645) (Art Institute of Chicago) | vrstvy, diagonály, rámování | `is_public_domain: true` |
+| Arthur Wesley Dow, [*Composition*, vyd. 1913](https://archive.org/details/composition_202112) | rozvržení ploch a tónů | Public Domain Mark (udává nahrávající); autor † 1922 |
+| H. P. Robinson, [*Pictorial Effect in Photography*, 1869](https://archive.org/details/pictorialeffecti00robi) (Getty Research Institute) | trojúhelníková a diagonální schémata | záznam práva neuvádí; volné stářím (autor † 1901) |
+
+Wikimedia Commons při ověřování odmítala požadavky (429) a API Met vracelo 410, proto odtud nic není.
 
 ## Technické údaje
-Ověřeno vyhledáváním 28. 12. 2026; stránky výrobců nešlo otevřít přímo.
+Ověřeno 28. 12. 2026.
 
 | Údaj | Zdroj |
 |---|---|
-| A7C II: synchronizace 1/160 s, blesk jen s mechanickou závěrkou | [Sony Help Guide](https://helpguide.sony.net/ilc/2360/v1/en/contents/231h_specifications_ilc2360.html) |
-| Sigma 20–200: 16,5 cm, 1:2 (28–85 mm), filtr 72 mm | [Sigma](https://www.sigma-global.com/en/lenses/c025_20_200_35_63/) |
-| Sigma: světelnost podle ohniska (neoficiální) | [The-Digital-Picture](https://www.the-digital-picture.com/Reviews/Lens-Specifications.aspx?Lens=1746) |
-| TT350S: GN 36, HSS, systém X, S1/S2 (část z neoficiálních popisů) | [Godox, návod](https://www.godox.com/static/upload/file/20230818/1692345454943992.pdf), [manuals.plus](https://manuals.plus/asin/B01N6A3HIC) |
+| A7C II: synchronizace 1/160 s (APS-C 1/200 s) s blesky Sony | [Sony Help Guide](https://helpguide.sony.net/ilc/2360/v1/en/contents/231h_specifications_ilc2360.html) |
+| A7C II: rozpoznávané cíle včetně Insect a Animal/Bird | [Sony Help Guide](https://helpguide.sony.net/ilc/2360/v1/en/contents/211h_recognition_target.html) |
+| Sigma 20–200: 16,5 cm na 28 mm, 1:2 (28–85 mm), filtr 72 mm, 540 g | [Sigma](https://www.sigma-global.com/en/lenses/c025_20_200_35_63/) |
+| Sigma: světelnost podle ohniska (neoficiální, na 50 mm upřesněno podle ukázek Sigmy) | [The-Digital-Picture](https://www.the-digital-picture.com/Reviews/Lens-Specifications.aspx?Lens=1746) |
+| TT350S: GN 36, HSS do 1/8000 s, systém X, S1/S2 (jen v režimu M), otáčení 0–270° | [Godox, japonský návod](https://www.godox.com/static/upload/file/20230818/1692345454943992.pdf) |

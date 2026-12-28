@@ -12,7 +12,7 @@
 ## Objektiv Sigma 20–200 mm
 Nejnižší clonové číslo roste s ohniskem. Přechody jsou přibližné, ověř na displeji:
 
-| Ohnisko | 20–21 | 22–27 | 28–37 | 38–49 | 50–82 | 83–200 mm |
+| Ohnisko | 20–21 | 22–27 | 28–37 | 38–50 | 51–82 | 83–200 mm |
 |---|---|---|---|---|---|---|
 | Nejnižší clona | f/3,5 | f/4 | f/4,5 | f/5 | f/5,6 | f/6,3 |
 

@@ -11,7 +11,7 @@ POLE = ["cislo", "nazev", "tema", "rezim", "clona", "cas", "iso", "ohnisko", "os
 STAVY = {"navrh", "zkontrolovano", "vyzkouseno"}
 ODDILY = ["## Nastavení", "## Postup", "## Nejde to?", "## Tip"]
 # Sigma 20–200 mm: nejnižší clonové číslo od daného ohniska
-SVETELNOST = [(83, 6.3), (50, 5.6), (38, 5.0), (28, 4.5), (22, 4.0), (20, 3.5)]
+SVETELNOST = [(83, 6.3), (51, 5.6), (38, 5.0), (28, 4.5), (22, 4.0), (20, 3.5)]
 
 
 def max_clona(mm):

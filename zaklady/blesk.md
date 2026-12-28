@@ -6,7 +6,7 @@ Karty předpokládají verzi **TT350S pro Sony** (2× AA). Model V350 má vlastn
 | Směrné číslo | 36 m (ISO 100, hlava na 105 mm) |
 | Režimy | TTL, manuál, stroboskop |
 | HSS | do 1/8000 s |
-| Bezdrátově | 2,4 GHz (systém Godox X), master i slave; optický slave S1/S2 |
+| Bezdrátově | 2,4 GHz (systém Godox X), master i slave; optický slave S1/S2 (jen v režimu M) |
 | Napájení | 2× AA, doporučené NiMH |
 
 ## Sony A7C II
