@@ -202,7 +202,9 @@ for slug,title,fn in (('zena','Žena',zena),('skupina','Skupina',skupina),('pes'
     sc=fn()
     page=Image.new('RGB',(1440,1560),(250,249,247)); d=ImageDraw.Draw(page)
     d.text((24,8),title+' · světlo a expozice',font=F(58),fill=K)
-    d.text((900,30),'○ motiv   □ foťák   ● světlo (pohled shora)',font=F(30),fill=K)
+    d.ellipse([900,36,920,56],outline=K,width=3); d.text((928,30),'motiv',font=F(30),fill=K)
+    d.rectangle([1020,38,1042,54],outline=K,width=3); d.text((1050,30),'foťák',font=F(30),fill=K)
+    d.ellipse([1142,38,1158,54],fill=RD); d.text((1166,30),'světlo (pohled shora)',font=F(30),fill=K)
     for i,(lt,ev,h,sub) in enumerate(VAR):
         x=14+(i%2)*712; y=90+(i//2)*734
         page.paste(sc.render(lt,ev),(x,y+84)); d.rectangle([x,y+84,x+W-1,y+84+H-1],outline=(150,144,140),width=2)
