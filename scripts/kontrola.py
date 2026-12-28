@@ -65,8 +65,7 @@ def main():
                     e.append(f"neznámý stav {h['stav']}")
                 e += objektiv(h)
                 for druh in ("scena", "svetlo", "blesk"):
-                    pripony = ("svg", "jpg") if druh == "scena" else ("svg",)  # scéna smí být i kresba podle fotky
-                    if not any(f"../kresby/{c}-{druh}.{x}" in text for x in pripony):
+                    if f"../kresby/{c}-{druh}.svg" not in text:
                         e.append(f"karta neodkazuje na kresbu {druh}")
         e += [f"chybí oddíl {o}" for o in ODDILY if o not in text]
         e += odkazy(p, text)

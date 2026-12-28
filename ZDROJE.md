@@ -29,9 +29,6 @@ Zatím z nich v kartách nic není. Stav k 28. 12. 2026: Pixabay, Pexels a Unspl
 
 U každého použitého obrázku se sem zapíše: číslo karty, odkaz na jeho stránku, autor, licence a datum stažení. U fotek s rozpoznatelnými lidmi nevyplývá z licence banky souhlas těch lidí.
 
-## Kresby podle vlastních fotek
-`kresby/008-scena.jpg` a `kresby/011-scena.jpg` jsou obkreslené z fotek uživatele (28. 12. 2026), s jeho svolením. Fotky v repozitáři nejsou. Skripty jsou v `navrhy/kolie/`.
-
 ## Technické údaje
 Ověřeno 28. 12. 2026.
 
