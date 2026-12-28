@@ -1,1 +1,80 @@
-# fotokarty
+# Fotopříručka
+
+Karty scén do terénu pro Sony A7C II, Sigma 20–200 mm a blesk Godox TT350S.
+Hodnoty jsou výchozí bod, ne záruka.
+
+Hotovo **10 z 214** karet. Stav: 📝 návrh, 🔎 zkontrolováno, ✅ vyzkoušeno.
+
+**Základy:** [expozice](zaklady/expozice.md) · [ostření](zaklady/ostreni.md) · [světlo](zaklady/svetlo.md) · [blesk](zaklady/blesk.md)
+
+[Šablona](SABLONA.md) · [Zdroje](ZDROJE.md) · Tisk na A4: PDF u každé hotové karty.
+
+## Zahrada a včely (1/12)
+
+- [001 Včela na květu](karty/001-vcela-na-kvetu.md) · 📝 návrh · [PDF](tisk/001-vcela-na-kvetu.pdf)
+
+Připravujeme: 002 Včely na česně; 003 Včelař při práci s rámkem; 004 Med proti světlu; 005 Rosa a detail květu; 006 Motýl a vážka; 031 Roj na větvi; 032 Plást a plod zblízka; 033 Vytáčení medu; 034 Sklenice na etiketu; 035 Záhon a sklizeň; 036 Zimní zahrada v jinovatce
+
+## Pes, lidé, doma (7/12)
+
+- [007 Pes v běhu](karty/007-pes-v-behu.md) · 📝 návrh · [PDF](tisk/007-pes-v-behu.pdf)
+- [008 Portrét psa zblízka](karty/008-portret-psa-zblizka.md) · 📝 návrh · [PDF](tisk/008-portret-psa-zblizka.pdf)
+- [009 Portrét ve světle z okna](karty/009-portret-ve-svetle-z-okna.md) · 📝 návrh · [PDF](tisk/009-portret-ve-svetle-z-okna.pdf)
+- [010 Rodina u stolu večer](karty/010-rodina-u-stolu-vecer.md) · 📝 návrh · [PDF](tisk/010-rodina-u-stolu-vecer.pdf)
+- [011 Skupinová fotka venku](karty/011-skupinova-fotka-venku.md) · 📝 návrh · [PDF](tisk/011-skupinova-fotka-venku.pdf)
+- [012 Portrét v protisvětle](karty/012-portret-v-protisvetle.md) · 📝 návrh · [PDF](tisk/012-portret-v-protisvetle.pdf)
+- [037 Pes ve sněhu](karty/037-pes-ve-snehu.md) · 📝 návrh · [PDF](tisk/037-pes-ve-snehu.pdf)
+
+Připravujeme: 038 Pes se otřepává z vody; 039 Pes se svítícím obojkem; 040 Staré rodinné fotky (repro); 041 Věci na prodej; 042 Portrét s bleskem mimo foťák
+
+## Na treku (2/12)
+
+- [013 Široké panorama z hřebene](karty/013-panorama-z-hrebene.md) · 📝 návrh · [PDF](tisk/013-panorama-z-hrebene.pdf)
+- [015 Parťák na stezce](karty/015-partak-na-stezce.md) · 📝 návrh · [PDF](tisk/015-partak-na-stezce.pdf)
+
+Připravujeme: 014 Vzdálené vrcholy ve vrstvách; 016 Les v mlze; 017 Potok a hedvábná voda; 018 Focení v dešti pod deštníkem; 043 Ráno v bivaku; 044 Vaření na vařiči; 045 Detail výbavy; 046 Přechod brodu; 047 Rozcestník a mapa; 048 Autoportrét na samospoušť
+
+## Večer a noc (0/12)
+
+
+Připravujeme: 019 Západ slunce se siluetou; 020 Modrá hodinka na návsi; 021 Mléčná dráha na 20 mm; 022 Stan pod hvězdami; 023 Táborák; 024 Měsíc na 200 mm; 049 Chůze s čelovkou; 050 Světlem psaný nápis; 051 Kapka zmrazená bleskem; 052 Tvrdé boční světlo; 053 Mlha pod lampou; 054 Prskavky
+
+## Obec, hasiči, akce (0/12)
+
+
+Připravujeme: 025 Hasičský útok; 026 Noční cvičení s majáky; 027 Průvod a vesnická slavnost; 028 Ohňostroj; 029 Kulturák a jeviště bez blesku; 030 Vánoční světýlka; 055 Proud vody proti slunci; 056 Mladí hasiči na trati; 057 Technika a výstroj; 058 Výroční schůze v sále; 059 Hasičský ples; 060 Brigáda v obci
+
+## Technika (0/25)
+
+
+Připravujeme: 061 Trojúhelník expozice; 062 Manuální režim; 063 Priorita clony; 064 Priorita času; 065 ISO a šum; 066 Hloubka ostrosti; 067 Jednorázové vs. průběžné ostření; 068 Volba ostřicího bodu; 069 Ostření tlačítkem AF-ON; 070 Způsoby měření světla; 071 Korekce expozice; 072 Čtení histogramu; 073 Nastavení bílé; 074 RAW a JPEG; 075 Práce s ohniskem; 076 Velikost snímače; 077 Čas podle ohniska; 078 Stabilizace z ruky; 079 Sériové snímání; 080 Expoziční bracketing; 081 Dálková spoušť; 082 Stativ správně; 083 Polarizační filtr; 084 Šedý (ND) filtr; 085 Slunečná šestnáctka
+
+## Kompozice (0/24)
+
+
+Připravujeme: 086 Třetiny; 087 Vodicí linie; 088 Popředí v krajině; 089 Rám v obraze; 090 Symetrie a zrcadlení; 091 Prázdný prostor; 092 Úhlopříčky; 093 Opakující se vzory; 094 Vyrovnaný horizont; 095 Pohled od země; 096 Pohled shora; 097 Prostor ve směru pohledu; 098 Zlatý řez; 099 Trojúhelníky; 100 Tři plány; 101 Jediný motiv; 102 Barevný akcent; 103 Doplňkové barvy; 104 Člověk jako měřítko; 105 Panning; 106 Na výšku, či na šířku; 107 Drobné detaily; 108 Hlídání pozadí; 109 Bokeh v kompozici
+
+## Světlo (0/28)
+
+
+Připravujeme: 110 Zlatá hodinka; 111 Svítání; 112 Sluneční hvězda; 113 Polední slunce; 114 Zataženo; 115 Mokrá ulice v dešti; 116 Doma při lampě; 117 Kostel uvnitř; 118 Muzeum a galerie; 119 Svíčky u stolu; 120 Stopy světel aut; 121 Noční město; 122 Neonové nápisy; 123 Bouřkové blesky; 124 Koncert; 125 Blesk o strop; 126 Přisvětlení venku; 127 Portrét ve stínu; 128 Bílý sníh; 129 Ostrá pláž; 130 Duha; 131 Paprsky v lese; 132 Tvář pod lampou; 133 Jídlo v restauraci; 134 Odrazy ve výlohách; 135 Zatmění Měsíce; 136 Vycházející Měsíc; 137 Mazlíček u lampy
+
+## Krajina a noční obloha (0/20)
+
+
+Připravujeme: 138 Polární záře; 139 Dráhy hvězd; 140 Meteorický roj; 141 Mořské vlny; 142 Podzimní les; 143 Zimní krajina; 144 Jezero za svítání; 145 Inverze pod nohama; 146 Táhnoucí se mraky; 147 Sněžení; 148 Rampouchy; 149 Duny; 150 Exotická pláž; 151 Listí na hladině; 152 Slunečnice; 153 Levandule; 154 Horské pleso; 155 Pobřežní útesy; 156 Kvetoucí sad; 157 Východ slunce v horách
+
+## Zvířata, lidé, sport (0/14)
+
+
+Připravujeme: 158 Letící ptáci; 159 Volně žijící zvěř; 160 Jelen mezi stromy; 161 Tuleni z odstupu; 162 Houby; 163 Kočka doma; 164 Běžící děti; 165 Portrét na cestách; 166 Zvíře za sklem v zoo; 167 Akvárium; 168 Fotbal; 169 Cyklisté; 170 Koně na pastvě; 171 Ptáci na rybníku
+
+## Město a cesty (0/14)
+
+
+Připravujeme: 172 Pouliční momentka; 173 Tržiště; 174 Nasvícené památky; 175 Rovné svislice u staveb; 176 Hotelový pokoj; 177 Z letadla; 178 Z jedoucího vlaku; 179 Skládané panorama; 180 Panorama města; 181 Most po setmění; 182 Odraz v kaluži; 183 Maják v noci; 184 Přístav; 185 Pouťové atrakce
+
+## Česko a Slovensko (0/29)
+
+
+Připravujeme: 186 Karlův most za úsvitu; 187 Pražský hrad večer; 188 Orloj; 189 Adventní trh na Staromáku; 190 Silvestr nad Vltavou; 191 Vyhlídka na Krumlov; 192 Pravčická brána; 193 Adršpach; 194 Zimní Sněžka; 195 Šumavská Vltava v mlze; 196 Zámek Lednice; 197 Moravské Toskánsko; 198 Pálavské vinice; 199 Chrám sv. Barbory; 200 Karlovarská kolonáda; 201 Skály Českého ráje; 202 Jihočeské rybníky; 203 Štrbské pleso; 204 Slovenský ráj; 205 Zámek Bojnice; 206 Bratislava večer; 207 Spišský hrad; 208 Hvězdy v Poloninách; 209 Masopust; 210 Kraslice; 211 Dušičkové svíčky; 212 Hokej na rybníku; 213 Sakury na Petříně; 214 Sjezdové lyžování
