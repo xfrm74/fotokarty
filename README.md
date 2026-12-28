@@ -3,7 +3,7 @@
 Karty scén do terénu pro Sony A7C II, Sigma 20–200 mm a blesk Godox TT350S.
 Hodnoty jsou výchozí bod, ne záruka.
 
-Hotovo **10 z 214** karet. Stav: 📝 návrh, 🔎 zkontrolováno, ✅ vyzkoušeno.
+Hotovo **20 z 214** karet. Stav: 📝 návrh, 🔎 zkontrolováno, ✅ vyzkoušeno.
 
 **Základy:** [expozice](zaklady/expozice.md) · [ostření](zaklady/ostreni.md) · [světlo](zaklady/svetlo.md) · [blesk](zaklady/blesk.md)
 
@@ -15,7 +15,7 @@ Hotovo **10 z 214** karet. Stav: 📝 návrh, 🔎 zkontrolováno, ✅ vyzkouše
 
 Připravujeme: 002 Včely na česně; 003 Včelař při práci s rámkem; 004 Med proti světlu; 005 Rosa a detail květu; 006 Motýl a vážka; 031 Roj na větvi; 032 Plást a plod zblízka; 033 Vytáčení medu; 034 Sklenice na etiketu; 035 Záhon a sklizeň; 036 Zimní zahrada v jinovatce
 
-## Pes, lidé, doma (7/12)
+## Pes, lidé, doma (11/12)
 
 - [007 Pes v běhu](karty/007-pes-v-behu.md) · 📝 návrh · [PDF](tisk/007-pes-v-behu.pdf)
 - [008 Portrét psa zblízka](karty/008-portret-psa-zblizka.md) · 📝 návrh · [PDF](tisk/008-portret-psa-zblizka.pdf)
@@ -24,15 +24,23 @@ Připravujeme: 002 Včely na česně; 003 Včelař při práci s rámkem; 004 Me
 - [011 Skupinová fotka venku](karty/011-skupinova-fotka-venku.md) · 📝 návrh · [PDF](tisk/011-skupinova-fotka-venku.pdf)
 - [012 Portrét v protisvětle](karty/012-portret-v-protisvetle.md) · 📝 návrh · [PDF](tisk/012-portret-v-protisvetle.pdf)
 - [037 Pes ve sněhu](karty/037-pes-ve-snehu.md) · 📝 návrh · [PDF](tisk/037-pes-ve-snehu.pdf)
+- [038 Pes se otřepává z vody](karty/038-pes-se-otrepava-z-vody.md) · 📝 návrh
+- [039 Pes se svítícím obojkem](karty/039-pes-se-sviticim-obojkem.md) · 📝 návrh
+- [040 Staré rodinné fotky (repro)](karty/040-stare-rodinne-fotky-repro.md) · 📝 návrh
+- [042 Portrét s bleskem mimo foťák](karty/042-portret-s-bleskem-mimo-fotak.md) · 📝 návrh
 
-Připravujeme: 038 Pes se otřepává z vody; 039 Pes se svítícím obojkem; 040 Staré rodinné fotky (repro); 041 Věci na prodej; 042 Portrét s bleskem mimo foťák
+Připravujeme: 041 Věci na prodej
 
-## Na treku (2/12)
+## Na treku (6/12)
 
 - [013 Široké panorama z hřebene](karty/013-panorama-z-hrebene.md) · 📝 návrh · [PDF](tisk/013-panorama-z-hrebene.pdf)
+- [014 Vzdálené vrcholy ve vrstvách](karty/014-vzdalene-vrcholy-ve-vrstvach.md) · 📝 návrh
 - [015 Parťák na stezce](karty/015-partak-na-stezce.md) · 📝 návrh · [PDF](tisk/015-partak-na-stezce.pdf)
+- [016 Les v mlze](karty/016-les-v-mlze.md) · 📝 návrh
+- [043 Ráno v bivaku](karty/043-rano-v-bivaku.md) · 📝 návrh
+- [048 Autoportrét na samospoušť](karty/048-autoportret-na-samospoust.md) · 📝 návrh
 
-Připravujeme: 014 Vzdálené vrcholy ve vrstvách; 016 Les v mlze; 017 Potok a hedvábná voda; 018 Focení v dešti pod deštníkem; 043 Ráno v bivaku; 044 Vaření na vařiči; 045 Detail výbavy; 046 Přechod brodu; 047 Rozcestník a mapa; 048 Autoportrét na samospoušť
+Připravujeme: 017 Potok a hedvábná voda; 018 Focení v dešti pod deštníkem; 044 Vaření na vařiči; 045 Detail výbavy; 046 Přechod brodu; 047 Rozcestník a mapa
 
 ## Večer a noc (0/12)
 
@@ -54,20 +62,22 @@ Připravujeme: 061 Trojúhelník expozice; 062 Manuální režim; 063 Priorita c
 
 Připravujeme: 086 Třetiny; 087 Vodicí linie; 088 Popředí v krajině; 089 Rám v obraze; 090 Symetrie a zrcadlení; 091 Prázdný prostor; 092 Úhlopříčky; 093 Opakující se vzory; 094 Vyrovnaný horizont; 095 Pohled od země; 096 Pohled shora; 097 Prostor ve směru pohledu; 098 Zlatý řez; 099 Trojúhelníky; 100 Tři plány; 101 Jediný motiv; 102 Barevný akcent; 103 Doplňkové barvy; 104 Člověk jako měřítko; 105 Panning; 106 Na výšku, či na šířku; 107 Drobné detaily; 108 Hlídání pozadí; 109 Bokeh v kompozici
 
-## Světlo (0/28)
+## Světlo (1/28)
 
+- [127 Portrét ve stínu](karty/127-portret-ve-stinu.md) · 📝 návrh
 
-Připravujeme: 110 Zlatá hodinka; 111 Svítání; 112 Sluneční hvězda; 113 Polední slunce; 114 Zataženo; 115 Mokrá ulice v dešti; 116 Doma při lampě; 117 Kostel uvnitř; 118 Muzeum a galerie; 119 Svíčky u stolu; 120 Stopy světel aut; 121 Noční město; 122 Neonové nápisy; 123 Bouřkové blesky; 124 Koncert; 125 Blesk o strop; 126 Přisvětlení venku; 127 Portrét ve stínu; 128 Bílý sníh; 129 Ostrá pláž; 130 Duha; 131 Paprsky v lese; 132 Tvář pod lampou; 133 Jídlo v restauraci; 134 Odrazy ve výlohách; 135 Zatmění Měsíce; 136 Vycházející Měsíc; 137 Mazlíček u lampy
+Připravujeme: 110 Zlatá hodinka; 111 Svítání; 112 Sluneční hvězda; 113 Polední slunce; 114 Zataženo; 115 Mokrá ulice v dešti; 116 Doma při lampě; 117 Kostel uvnitř; 118 Muzeum a galerie; 119 Svíčky u stolu; 120 Stopy světel aut; 121 Noční město; 122 Neonové nápisy; 123 Bouřkové blesky; 124 Koncert; 125 Blesk o strop; 126 Přisvětlení venku; 128 Bílý sníh; 129 Ostrá pláž; 130 Duha; 131 Paprsky v lese; 132 Tvář pod lampou; 133 Jídlo v restauraci; 134 Odrazy ve výlohách; 135 Zatmění Měsíce; 136 Vycházející Měsíc; 137 Mazlíček u lampy
 
 ## Krajina a noční obloha (0/20)
 
 
 Připravujeme: 138 Polární záře; 139 Dráhy hvězd; 140 Meteorický roj; 141 Mořské vlny; 142 Podzimní les; 143 Zimní krajina; 144 Jezero za svítání; 145 Inverze pod nohama; 146 Táhnoucí se mraky; 147 Sněžení; 148 Rampouchy; 149 Duny; 150 Exotická pláž; 151 Listí na hladině; 152 Slunečnice; 153 Levandule; 154 Horské pleso; 155 Pobřežní útesy; 156 Kvetoucí sad; 157 Východ slunce v horách
 
-## Zvířata, lidé, sport (0/14)
+## Zvířata, lidé, sport (1/14)
 
+- [164 Běžící děti](karty/164-bezici-deti.md) · 📝 návrh
 
-Připravujeme: 158 Letící ptáci; 159 Volně žijící zvěř; 160 Jelen mezi stromy; 161 Tuleni z odstupu; 162 Houby; 163 Kočka doma; 164 Běžící děti; 165 Portrét na cestách; 166 Zvíře za sklem v zoo; 167 Akvárium; 168 Fotbal; 169 Cyklisté; 170 Koně na pastvě; 171 Ptáci na rybníku
+Připravujeme: 158 Letící ptáci; 159 Volně žijící zvěř; 160 Jelen mezi stromy; 161 Tuleni z odstupu; 162 Houby; 163 Kočka doma; 165 Portrét na cestách; 166 Zvíře za sklem v zoo; 167 Akvárium; 168 Fotbal; 169 Cyklisté; 170 Koně na pastvě; 171 Ptáci na rybníku
 
 ## Město a cesty (0/14)
 
