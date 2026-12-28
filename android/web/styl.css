@@ -1,0 +1,21 @@
+:root { color-scheme: light dark; --papir:#fbf7ee; --text:#2e2a27; --jemne:#6f685c; --linka:#ddd3bf; --karta:#fff; --odkaz:#8a4f08; }
+@media (prefers-color-scheme: dark) {
+  :root { --papir:#1d1b19; --text:#ece6da; --jemne:#a89f8c; --linka:#3c3833; --karta:#27241f; --odkaz:#f0a94a; }
+}
+body { margin:0; background:var(--papir); color:var(--text); font:17px/1.5 sans-serif; }
+main { max-width:40rem; margin:0 auto; padding:12px 14px 48px; }
+h1 { font-size:1.5rem; line-height:1.2; margin:.4em 0; }
+h2 { font-size:1.2rem; margin:1.4em 0 .4em; border-bottom:2px solid var(--linka); }
+h3 { font-size:1.05rem; margin:1em 0 .4em; }
+a { color:var(--odkaz); }
+img { display:block; width:100%; height:auto; border-radius:8px; margin:10px 0; background:#fbf7ee; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; vertical-align:top; padding:6px 8px; border-bottom:1px solid var(--linka); }
+ul, ol { padding-left:1.3em; }
+li { margin:.3em 0; }
+input, button { font:inherit; color:var(--text); background:var(--karta); border:1px solid var(--linka); border-radius:10px; padding:10px 12px; }
+input { box-sizing:border-box; width:100%; }
+.polozka { display:flex; gap:12px; padding:13px 12px; margin:6px 0; background:var(--karta); border:1px solid var(--linka); border-radius:10px; color:var(--text); text-decoration:none; }
+.polozka b { color:var(--jemne); min-width:2.2em; }
+.drobne { color:var(--jemne); font-size:.9rem; }
+.zpet { display:inline-block; padding:10px 0; text-decoration:none; }
