@@ -24,21 +24,21 @@ Připravujeme: 002 Včely na česně; 003 Včelař při práci s rámkem; 004 Me
 - [011 Skupinová fotka venku](karty/011-skupinova-fotka-venku.md) · 📝 návrh · [PDF](tisk/011-skupinova-fotka-venku.pdf)
 - [012 Portrét v protisvětle](karty/012-portret-v-protisvetle.md) · 📝 návrh · [PDF](tisk/012-portret-v-protisvetle.pdf)
 - [037 Pes ve sněhu](karty/037-pes-ve-snehu.md) · 📝 návrh · [PDF](tisk/037-pes-ve-snehu.pdf)
-- [038 Pes se otřepává z vody](karty/038-pes-se-otrepava-z-vody.md) · 📝 návrh
-- [039 Pes se svítícím obojkem](karty/039-pes-se-sviticim-obojkem.md) · 📝 návrh
-- [040 Staré rodinné fotky (repro)](karty/040-stare-rodinne-fotky-repro.md) · 📝 návrh
-- [042 Portrét s bleskem mimo foťák](karty/042-portret-s-bleskem-mimo-fotak.md) · 📝 návrh
+- [038 Pes se otřepává z vody](karty/038-pes-se-otrepava-z-vody.md) · 📝 návrh · [PDF](tisk/038-pes-se-otrepava-z-vody.pdf)
+- [039 Pes se svítícím obojkem](karty/039-pes-se-sviticim-obojkem.md) · 📝 návrh · [PDF](tisk/039-pes-se-sviticim-obojkem.pdf)
+- [040 Staré rodinné fotky (repro)](karty/040-stare-rodinne-fotky-repro.md) · 📝 návrh · [PDF](tisk/040-stare-rodinne-fotky-repro.pdf)
+- [042 Portrét s bleskem mimo foťák](karty/042-portret-s-bleskem-mimo-fotak.md) · 📝 návrh · [PDF](tisk/042-portret-s-bleskem-mimo-fotak.pdf)
 
 Připravujeme: 041 Věci na prodej
 
 ## Na treku (6/12)
 
 - [013 Široké panorama z hřebene](karty/013-panorama-z-hrebene.md) · 📝 návrh · [PDF](tisk/013-panorama-z-hrebene.pdf)
-- [014 Vzdálené vrcholy ve vrstvách](karty/014-vzdalene-vrcholy-ve-vrstvach.md) · 📝 návrh
+- [014 Vzdálené vrcholy ve vrstvách](karty/014-vzdalene-vrcholy-ve-vrstvach.md) · 📝 návrh · [PDF](tisk/014-vzdalene-vrcholy-ve-vrstvach.pdf)
 - [015 Parťák na stezce](karty/015-partak-na-stezce.md) · 📝 návrh · [PDF](tisk/015-partak-na-stezce.pdf)
-- [016 Les v mlze](karty/016-les-v-mlze.md) · 📝 návrh
-- [043 Ráno v bivaku](karty/043-rano-v-bivaku.md) · 📝 návrh
-- [048 Autoportrét na samospoušť](karty/048-autoportret-na-samospoust.md) · 📝 návrh
+- [016 Les v mlze](karty/016-les-v-mlze.md) · 📝 návrh · [PDF](tisk/016-les-v-mlze.pdf)
+- [043 Ráno v bivaku](karty/043-rano-v-bivaku.md) · 📝 návrh · [PDF](tisk/043-rano-v-bivaku.pdf)
+- [048 Autoportrét na samospoušť](karty/048-autoportret-na-samospoust.md) · 📝 návrh · [PDF](tisk/048-autoportret-na-samospoust.pdf)
 
 Připravujeme: 017 Potok a hedvábná voda; 018 Focení v dešti pod deštníkem; 044 Vaření na vařiči; 045 Detail výbavy; 046 Přechod brodu; 047 Rozcestník a mapa
 
@@ -64,7 +64,7 @@ Připravujeme: 086 Třetiny; 087 Vodicí linie; 088 Popředí v krajině; 089 R�
 
 ## Světlo (1/28)
 
-- [127 Portrét ve stínu](karty/127-portret-ve-stinu.md) · 📝 návrh
+- [127 Portrét ve stínu](karty/127-portret-ve-stinu.md) · 📝 návrh · [PDF](tisk/127-portret-ve-stinu.pdf)
 
 Připravujeme: 110 Zlatá hodinka; 111 Svítání; 112 Sluneční hvězda; 113 Polední slunce; 114 Zataženo; 115 Mokrá ulice v dešti; 116 Doma při lampě; 117 Kostel uvnitř; 118 Muzeum a galerie; 119 Svíčky u stolu; 120 Stopy světel aut; 121 Noční město; 122 Neonové nápisy; 123 Bouřkové blesky; 124 Koncert; 125 Blesk o strop; 126 Přisvětlení venku; 128 Bílý sníh; 129 Ostrá pláž; 130 Duha; 131 Paprsky v lese; 132 Tvář pod lampou; 133 Jídlo v restauraci; 134 Odrazy ve výlohách; 135 Zatmění Měsíce; 136 Vycházející Měsíc; 137 Mazlíček u lampy
 
@@ -75,7 +75,7 @@ Připravujeme: 138 Polární záře; 139 Dráhy hvězd; 140 Meteorický roj; 141
 
 ## Zvířata, lidé, sport (1/14)
 
-- [164 Běžící děti](karty/164-bezici-deti.md) · 📝 návrh
+- [164 Běžící děti](karty/164-bezici-deti.md) · 📝 návrh · [PDF](tisk/164-bezici-deti.pdf)
 
 Připravujeme: 158 Letící ptáci; 159 Volně žijící zvěř; 160 Jelen mezi stromy; 161 Tuleni z odstupu; 162 Houby; 163 Kočka doma; 165 Portrét na cestách; 166 Zvíře za sklem v zoo; 167 Akvárium; 168 Fotbal; 169 Cyklisté; 170 Koně na pastvě; 171 Ptáci na rybníku
 
