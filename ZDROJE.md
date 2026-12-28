@@ -17,6 +17,18 @@ Licence a záznamy ověřeny 28. 12. 2026. Předlohy slouží jen ke studiu prin
 
 Wikimedia Commons při ověřování odmítala požadavky (429) a API Met vracelo 410, proto odtud nic není.
 
+## Fotobanky pro vzory a ilustrace
+Zatím z nich v kartách nic není. Stav k 28. 12. 2026: Pixabay, Pexels a Unsplash odmítly přímé otevření licenční stránky (403/401), údaje o nich jsou z vyhledávání.
+
+| Zdroj | Licence ve zkratce | Na co pozor |
+|---|---|---|
+| [Pixabay](https://pixabay.com/cs/service/license/) (má i ilustrace) | zdarma, bez uvedení autora, lze upravovat | nešířit samostatně v podstatě nezměněné (ani jen ořez, filtr, změnu barev) |
+| [Pexels](https://www.pexels.com/license/) | zdarma, bez uvedení autora, lze upravovat | neprodávat nezměněné kopie (údaj z druhotného zdroje) |
+| [Unsplash](https://unsplash.com/license) | zdarma, bez uvedení autora | neprodávat nezměněné, neskládat z nich konkurenční banku |
+| [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia) | liší se soubor od souboru (CC0, CC BY, CC BY-SA aj.) | ověřit u každého souboru, u BY uvést autora, u SA sdílet úpravy pod stejnou licencí |
+
+U každého použitého obrázku se sem zapíše: číslo karty, odkaz na jeho stránku, autor, licence a datum stažení. U fotek s rozpoznatelnými lidmi nevyplývá z licence banky souhlas těch lidí.
+
 ## Technické údaje
 Ověřeno 28. 12. 2026.
 
