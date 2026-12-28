@@ -30,7 +30,7 @@ def man(x,y,h,col=G):
 s=T(30,82,'záběr',n=20)+frame(30,95,510,400)
 s+=man(190,190,290)+man(370,180,300)+f'<g fill="{G}" stroke="{K}" stroke-width="3"><ellipse cx="270" cy="440" rx="75" ry="32"/><circle cx="345" cy="398" r="24"/><path d="M330 380L330 355L348 376ZM352 376L372 357L366 386ZM215 460V485M250 468V488M300 468V488M325 460V485"/></g>'
 s+=af(190,222,24)+af(370,213,24)+T(40,525,'tváře na horní třetině, okraj po stranách',n=20)
-s+=T(580,82,'shora',n=20)+f'<circle cx="910" cy="130" r="28" fill="none" stroke="{R}" stroke-width="4"/><path d="M884 150L820 200M820 200l6-20M820 200l21-2" stroke="{R}" stroke-width="4" fill="none"/>'+T(940,225,'slunce šikmo zezadu',R,20,'end')
+s+=T(580,82,'shora',n=20)+f'<circle cx="910" cy="130" r="28" fill="none" stroke="{R}" stroke-width="4"/><path d="M884 150L820 200M820 200l6-20M820 200l21-2" stroke="{R}" stroke-width="4" fill="none"/>'+T(860,125,'slunce šikmo zezadu',R,20,'end')
 s+=f'<g fill="{G}" stroke="{K}" stroke-width="3"><circle cx="700" cy="240" r="24"/><circle cx="780" cy="240" r="24"/><circle cx="740" cy="300" r="17"/></g>'
 s+=f'<rect x="715" y="450" width="52" height="30" fill="{K}"/><rect x="729" y="432" width="24" height="18" fill="{K}"/><path d="M741 432L630 230M741 432L852 230" stroke="#999" stroke-width="2" stroke-dasharray="7 7" fill="none"/>'
 s+=T(790,390,'4–6 m')+T(580,525,'35–50 mm · f/8 · 1/250')
