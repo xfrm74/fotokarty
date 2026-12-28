@@ -1,7 +1,11 @@
-# Návrh: karta 009 jako studie ze zápisníku
-Zatím neschváleno, karty tento obrázek nepoužívají.
+# Návrhy kresby pro kartu 009
+Zatím neschváleno, karty tyto obrázky nepoužívají.
 
+## 2. Volná skica
+![Skica](009-skica.jpg)
+
+## 1. Vymodelovaná studie
 ![Studie](009-studie.jpg)
 
-Vytvoření (numpy, Pillow): stáhnout font Caveat (OFL, Google Fonts) jako `font/caveat.bin`,
-potom `python3 study.py && python3 draw.py`.
+Potřebuje numpy, Pillow a font Caveat (OFL, Google Fonts) jako `font/caveat.bin`.
+Studie: `python3 study.py && python3 draw.py`. Skica: `python3 skica.py` (vedle `draw.py`).
